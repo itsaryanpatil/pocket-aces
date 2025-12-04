@@ -1,0 +1,20 @@
+{
+  "name": "poker-mvp-server",
+  "version": "1.0.0",
+  "description": "MERN poker MVP server (Express + Socket.IO)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test:deck": "node tests/deck.test.js",
+    "test:pots": "node tests/pots.test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pokersolver": "^2.1.4",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
